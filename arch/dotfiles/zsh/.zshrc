@@ -139,3 +139,11 @@ export LC_ALL="en_US.UTF-8"
 #        command swaymsg "$@"
 #    }
 #fi
+
+
+# Prevent zsh_history from getting corrupt
+HISTFILE=~/.zsh_history
+HISTSIZE=50000
+SAVEHIST=50000
+
+setopt APPEND_HISTORY
